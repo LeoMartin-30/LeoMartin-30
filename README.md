@@ -10,6 +10,7 @@ I design, evaluate, and deploy production AI systems and operational automations
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[github](https://github.com/LeoMartin-30/github)** | Personal site. One HTML file, no build step. | HTML, Tailwind CSS, Vercel |
 | **[open-mail-ai-agent](https://github.com/LeoMartin-30/open-mail-ai-agent)** | Production-hardened document ingestion, async OCR, classification, and multi-country operational routing with idempotent deduplication, audit/replay workflows, and dual Sheets/Supabase backends. | OpenAI API, n8n, Supabase, Apps Script, Python |
 | **[pdf-splitter-api](https://github.com/LeoMartin-30/pdf-splitter-api)** | Lightweight microservice that splits multi-document scanned PDFs on blank separator pages for downstream OCR pipelines. | Python, FastAPI, Pydantic, pypdf, Docker |
 | **[voice-transcription](https://github.com/LeoMartin-30/voice-transcription)** | 100% local push-to-talk speech-to-text and LLM reformatting for Apple Silicon (zero data leaves the machine). | Python, MLX Whisper, Ollama, Raycast |
@@ -27,5 +28,6 @@ I design, evaluate, and deploy production AI systems and operational automations
 
 ### Links
 
+- **Site:** [github.com/LeoMartin-30/github](https://github.com/LeoMartin-30/github)
 - **Malt:** [en.malt.fr/profile/fde](https://en.malt.fr/profile/fde)
 - **LinkedIn:** [linkedin.com/in/léo-martin-](https://www.linkedin.com/in/léo-martin-/)
